@@ -1,0 +1,29 @@
+name: pal-interview
+description: 25fps PAL 1080p preset for multi-channel cinema camera interviews
+
+sequence:
+  name: "01 - Interview Rough Cut"
+  width: 1920
+  height: 1080
+  fps: "25/1"
+  scaling: fill            # fills 1080p frame cleanly with 4K source footage
+
+audio:
+  channel_select: auto-snr # isolates cleanest lav/boom mic from multi-channel tracks
+  backup_channels: mute    # keeps backup camera channels muted on A2..An for safety
+  crossfade_frames: 2
+
+editing:
+  max_pause_ms: 600
+  target_pause_ms: 180
+  pad_head_ms: 40
+  pad_tail_ms: 60
+  coalesce_gap_ms: 180
+  auto_punch_in: true
+  punch_in_scale_pct: 65
+
+export:
+  formats:
+    - premiere-xml
+    - otio
+    - markdown

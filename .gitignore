@@ -1,0 +1,31 @@
+# Local project cache & extracted proxies
+.cutline/
+.trama/
+
+# Build artifacts & binaries
+/bin/
+/dist/
+trama
+trama.exe
+*.test
+*.out
+coverage.out
+
+# Environment & secrets
+.env
+.env.*
+
+# Media & exported test renders (keep synthetic fixtures generated in tests)
+*.mp4
+*.mov
+*.mxf
+*.mkv
+*.wav
+*.mp3
+*.prproj
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
